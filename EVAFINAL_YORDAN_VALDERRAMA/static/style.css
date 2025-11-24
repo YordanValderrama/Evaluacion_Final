@@ -1,0 +1,141 @@
+:root {
+  --color-primario: #34495e;
+  --color-secundario: #e74c3c;
+  --color-secundario-hover: #c0392b;
+  --color-fondo: #f5f7fa;
+  --color-blanco: #ffffff;
+  --color-formulario: rgba(255, 255, 255, 0.95);
+  --sombra: rgba(0,0,0,0.08);
+  --color-volver: #3498db;
+  --color-volver-hover: #2980b9;
+}
+
+/* Fondo general */
+body {
+  background: linear-gradient(135deg, #f9f9f9, #e0e5ec);
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  color: var(--color-primario);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Contenedor del formulario */
+.container {
+  background: var(--color-formulario);
+  padding: 50px 35px;
+  border-radius: 20px;
+  box-shadow: 0 12px 25px var(--sombra);
+  width: 400px;
+  text-align: center;
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px var(--sombra);
+}
+
+/* Títulos */
+h1, h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: var(--color-primario);
+  letter-spacing: 0.5px;
+}
+
+/* Formularios */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+label {
+  font-weight: 500;
+  color: var(--color-primario);
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 1px 4px rgba(0,0,0,0.05);
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus {
+  border-color: var(--color-secundario-hover);
+  box-shadow: 0 0 8px rgba(231, 76, 60, 0.2);
+  outline: none;
+}
+
+/* Contenedor de botones en línea */
+.botones-flex {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* Botones de formulario y de volver */
+.botones-flex input[type="submit"],
+.botones-flex .btn {
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  min-width: 120px;
+  text-align: center;
+}
+
+.botones-flex input[type="submit"] {
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  border: none;
+}
+
+.botones-flex input[type="submit"]:hover {
+  background: var(--color-secundario-hover);
+  transform: scale(1.05);
+}
+
+.botones-flex .btn-volver {
+  background: var(--color-volver);
+  color: var(--color-blanco);
+  text-decoration: none;
+}
+
+.botones-flex .btn-volver:hover {
+  background: var(--color-volver-hover);
+  transform: scale(1.05);
+}
+
+/* Resultados */
+.resultado {
+  margin-top: 30px;
+  padding: 22px;
+  background: rgba(236, 240, 241, 0.9);
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: inset 0 3px 6px rgba(0,0,0,0.05);
+}
+
+.resultado p {
+  margin: 8px 0;
+  font-size: 15px;
+}
